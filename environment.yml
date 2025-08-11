@@ -1,0 +1,30 @@
+name: geospatial-ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - gdal
+  - rasterio
+  - geopandas
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - folium
+  - jupyterlab
+  - pytorch           # if using PyTorch
+  - pytorch-lightning # optional for structured training loops
+  - torchvision       # if doing CNN/image work
+  - pip:
+      - tensorflow     # if you prefer TF/Keras over PyTorch
+      - albumentations # for data augmentation
+      - fiona
+      - shapely
+      - pyproj
+
+# conda env export > environment.yml
+# conda env create -f environment.yml
+# conda activate geospatial-ml
+# conda env update --file environment.yml 
